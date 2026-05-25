@@ -1,0 +1,5 @@
+{
+  "name": "DepEd Class Record System",
+  "description": "A comprehensive web-based class record and grade computation system for Grades 1-10, featuring Excel-like encoding, automatic grade transmutation, and special MAPEH handling.",
+  "requestFramePermissions": []
+}
